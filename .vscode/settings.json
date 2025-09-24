@@ -1,0 +1,25 @@
+{
+    "files.associations": {
+        "*.txt": "cmake",
+        "stdint.h": "c",
+        "compare": "c",
+        "qterm.h": "c",
+        "qdrive.h": "c",
+        "ux_device_stack.h": "c",
+        "app_usbx_device.h": "c",
+        "ux_device_descriptors.h": "c",
+        "ux_stm32_config.h": "c",
+        "ux_device_cdc_acm.h": "c",
+        "ux_dcd_stm32.h": "c",
+        "ux_device_class_cdc_acm.h": "c",
+        "ux_api.h": "c",
+        "usb_device.h": "c",
+        "usbd_def.h": "c",
+        "usbd_conf.h": "c",
+        "stm32f4xx.h": "c",
+        "bsp.h": "c",
+        "usbd_cdc_if.h": "c",
+        "pid.h": "c",
+        "stdarg.h": "c"
+    }
+}
